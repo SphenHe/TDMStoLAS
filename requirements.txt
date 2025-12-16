@@ -1,0 +1,6 @@
+nptdms
+numpy
+scipy
+lasio
+pandas
+tqdm
